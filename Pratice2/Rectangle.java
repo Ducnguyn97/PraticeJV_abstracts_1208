@@ -3,8 +3,8 @@ package Pratice2;
 import java.awt.*;
 
 public class Rectangle extends shape {
-    private double width;
-    private double length;
+    private double width = 1.0;
+    private double length = 1.0;
 
     public Rectangle(){};
 

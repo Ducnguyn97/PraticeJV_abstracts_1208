@@ -1,8 +1,8 @@
 package Pratice2;
 
 public class shape {
-    private String color;
-    private boolean fill;
+    private String color= "blue";
+    private boolean fill= true;
 
     public shape() {};
 
